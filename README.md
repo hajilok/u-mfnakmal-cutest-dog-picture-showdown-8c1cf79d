@@ -1,0 +1,11 @@
+[![make.fun · u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d](https://make.fun/badge/u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d.svg)](https://make.fun/bounty/u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d?ref=41fw6r6c)
+[![rank](https://make.fun/badge/u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d/hajilok/u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d/rank.svg)](https://make.fun/bounty/u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d/leaderboard?ref=41fw6r6c)
+[![reward](https://make.fun/badge/u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d/hajilok/u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d/reward.svg)](https://make.fun/bounty/u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d?ref=41fw6r6c)
+
+# Burrito Puppy — a dachshund in a mustard knit blanket
+
+One AI-generated cute dog portrait for the Cutest Dog Picture Showdown: a
+dachshund puppy wrapped snugly in a chunky mustard-yellow knitted blanket,
+only its face and one tiny paw peeking out, huge glossy eyes on the camera.
+
+`main.ts` copies `dog.png` (1024x1024, under 1 MiB) to `/output/entry.png`.
